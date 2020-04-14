@@ -2,20 +2,19 @@
 
 If the DLL has been installed and loaded successfully, a console window (a black DOS-like window) should exist when the server is launched. The DLL's method of input and output is this console window. Output from the DLL will appear in the title bar. The title bar of the console window will have the name of the DLL project and the version. In addition, it will have the current draw state.
 
-# Enable/Disable Drawing Manually
+# Running a BMS MP Session
 
-Server admins can enable and disable drawing by doing the following:
+## 2D
 
-1. Placing the focus on the aforementioned console window (and NOT the BMS window).
-2. Press either [`CTRL+BREAK`] or [`CTRL+C`].
+Nothing has changed in terms of 2D operations. Server admins can host missions however they want in 2D. Drawing is completely functional. This can be a bit hard on the system if a server with no graphics card recons something in the 2D world.
 
-# 
+## Loading in 3D
 
-## Freezing at the Loading Screen
+Servers that are hosting Tactical Engagements or Campaigns must be the first in 3D.
 
-Most likely the server is not frozen. Instead, F4DXWrapper has detected that BMS is reporting that it is in 3D before rendering of the cockpit has begun. This means that drawing has been disabled before the server has made it into the pit.
+Drawing should automatically stop some time during the loading screen before the server appears to enter the 3D world. When the server has entered 3D, if the server has audio still enabled, sounds from the 3D world should still be heard.
 
-If sound is enabled on the server, the server administrator should be able to hear the 3D noises (ie. wind). The server is successfully in 3D.
+The mission can be continued how it normally would.
 
 ## Exiting from 3D
 
@@ -27,3 +26,10 @@ When it comes time to exit the server from 3D, this may be difficult as the serv
 Drawing will re-enable automatically within 30 seconds (worst case).
 
 If all else fails, and the server admin is hopelessly lost or playing with the Element menu by accident, it is possible to re-enable drawing manually.
+
+# Enable/Disable Drawing Manually
+
+Server admins can enable and disable drawing by doing the following:
+
+1. Placing the focus on the aforementioned console window (and NOT the BMS window).
+2. Press either [`CTRL+BREAK`] or [`CTRL+C`].
