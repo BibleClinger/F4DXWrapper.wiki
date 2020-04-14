@@ -6,7 +6,7 @@ This is a simplified diagram as to how Falcon BMS would draw to the screen norma
 
 ![F4DXWrapper_NormalOperations](https://user-images.githubusercontent.com/58237926/79204433-8ab34a80-7e0a-11ea-9779-6f8da344b7a8.png)
 
-The time it takes for d3d9.dll to perform its own computations and pass on the necessary information to the OS and drivers takes time. This time can drive down the frame rate, sometimes significantly. When Falcon BMS has a low frame rate, performance on the server begins to suffer. If server performance becomes too degraded, unexpected things can begin to happen, and the server simulation fidelity becomes unstable.
+The time it takes for d3d9.dll to perform its own computations and pass on the necessary information to the OS and drivers can be lengthy, especially on older hardware. This used time can drive down the frame rate, sometimes significantly. When Falcon BMS has a low frame rate, performance on the server begins to suffer. If server performance becomes too degraded, unexpected things can begin to happen, and the server simulation fidelity becomes unstable.
 
 ## Dedicated Servers
 
