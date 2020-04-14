@@ -26,7 +26,7 @@ F4DXWrapper d3d9.dll is able to read from Falcon BMS' shared memory, which is pu
 
 When Falcon BMS is in 2D, F4DXWrapper's d3d9.dll sends the draw requests from Falcon BMS to the real d3d9.dll. This results in normal drawing operations.
 
-When Falcon BMS is in 3D, F4DXWrapper's d3d9.dll ceases to send these requests. As far as Falcon BMS is concerned, it thinks it's finishing drawing in record time and receiving a boost in FPS. It has no idea that its drawing requests are being discarded. This enables the server to focus on more the simulation aspects, such as AI calculations and network code.
+When Falcon BMS is in 3D, F4DXWrapper's d3d9.dll ceases to send these requests. As far as Falcon BMS is concerned, it thinks it's finishing drawing in record time and receiving a boost in FPS. It has no idea that its drawing requests are being discarded. This enables the server to focus more resources on the simulation aspects, such as AI calculations and network code.
 
 A simplified diagram of how the new dll works is provided here:
 
