@@ -6,7 +6,7 @@ This will be where documentation for server administrators will be found.
 
 # Topics
 
-* [[Getting Started]]
-* [[How It Works]]
-* [[Usage]]
-* [["Help! I have a problem!"]]
+1. [[Getting Started]]
+2. [[How It Works]]
+3. [[Usage]]
+4. [["Help! I have a problem!"]]
