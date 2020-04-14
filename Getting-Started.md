@@ -15,3 +15,8 @@ If a server admin is trying to benchmark server performance, he should consider 
 These files are overwritten every time the server is launched with this command line switch.
 
 Having these files enables you to see how BMS recorded its FPS. By comparing two different executions of the same mission, server admins can get an idea as to how much performance gain this DLL is bringing. More FPS is better performance.
+
+## -window and Resolution
+
+- It is highly recommended to run Falcon BMS with the `-window` command line switch. As the server administrator may have to tab out frequently, this should make it much easier.
+- Resolution should be set at 1024x768.
