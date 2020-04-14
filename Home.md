@@ -7,5 +7,5 @@ This will be where documentation for server administrators will be found.
 # Topics
 
 * [[Getting Started]]
-* How It Works
+* [[How It Works]]
 * Usage
