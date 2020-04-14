@@ -15,4 +15,6 @@ If sound is enabled on the server, the server administrator should be able to he
 
 # Installed on Client and My Screen is Black
 
-This project is not meant to be installed and used on clients that intending to fly. This is for server administrators.
+This project is intended only for server administrators and server instances that going to remain in RAMP on the ground without flying.
+
+A client that intends to fly can't benefit from installing this DLL directly.
