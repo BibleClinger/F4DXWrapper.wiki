@@ -27,7 +27,7 @@ Drawing will re-enable automatically within 30 seconds (worst case).
 
 If all else fails, and the server admin is hopelessly lost or playing with the Element menu by accident, it is possible to re-enable drawing manually.
 
-# Enable/Disable Drawing Manually
+## Enable/Disable Drawing Manually
 
 Server admins can enable and disable drawing by doing the following:
 
