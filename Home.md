@@ -8,4 +8,4 @@ This will be where documentation for server administrators will be found.
 
 * [[Getting Started]]
 * [[How It Works]]
-* Usage
+* [[Usage]]
