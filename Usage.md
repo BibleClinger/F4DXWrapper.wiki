@@ -32,4 +32,4 @@ If all else fails, and the server admin is hopelessly lost or playing with the E
 Server admins can enable and disable drawing by doing the following:
 
 1. Placing the focus on the aforementioned console window (and NOT the BMS window).
-2. Press either [`CTRL+BREAK`] or [`CTRL+C`].
+2. Press either [`CTRL+BREAK`] or [`CTRL+C`]. Either key combination will work.
