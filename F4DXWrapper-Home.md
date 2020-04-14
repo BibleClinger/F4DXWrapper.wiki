@@ -8,6 +8,4 @@ This will be where documentation for server administrators will be found.
 
 * Installation
 * How It Works
-* Recommended Settings and Procedures
 * Usage
-* Planned Updates
