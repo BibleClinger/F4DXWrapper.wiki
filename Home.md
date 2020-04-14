@@ -1,1 +1,11 @@
-Welcome to the F4DXWrapper wiki!
+# Welcome
+
+Welcome to the F4DXWrapper wiki.
+
+This will be where documentation for server administrators will be found.
+
+# Topics
+
+* Installation
+* How It Works
+* Usage
