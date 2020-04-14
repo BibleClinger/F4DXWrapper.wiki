@@ -23,7 +23,7 @@ When it comes time to exit the server from 3D, this may be difficult as the serv
 1. Ensure that focus is on the BMS window (and NOT the aforementioned console window).
 2. Press `ESC->E` to exit, just as if you drawing was enabled.
 
-Drawing will re-enable automatically within 30 seconds (worst case).
+Drawing will re-enable automatically within 30 seconds (worst case) of leaving 3D.
 
 If all else fails, and the server admin is hopelessly lost or playing with the Element menu by accident, it is possible to re-enable drawing manually.
 
