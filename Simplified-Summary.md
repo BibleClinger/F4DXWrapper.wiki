@@ -1,8 +1,9 @@
-F4DXWrapper is an open source d3d9 wrapper designed for Falcon BMS 4.34 servers and compatible with U3.
+F4DXWrapper is an open source D3D wrapper designed for Falcon BMS 4.34 U3, 4.34 U4, and 4.35 servers.
 
 # Installation
 
-Place F4DXWrapper's `d3d9.dll` in the server's `Falcon BMS 4.34\bin\x64`
+For Falcon BMS 4.34: Place F4DXWrapper's `d3d9.dll` in the server's `Falcon BMS 4.34\bin\x64`
+For Falcon BMS 4.35: Place F4DXWrapper's `d3d11.dll` in the server's `Falcon BMS 4.35\bin\x64`
 
 # How does it work?
 
